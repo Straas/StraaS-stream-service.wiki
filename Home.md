@@ -1,3 +1,1 @@
 # StraaS stream service
-
-## [[API]]
