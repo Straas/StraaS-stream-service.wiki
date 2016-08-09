@@ -1,6 +1,9 @@
 StraaS stream service
 =========================
 
+[[FTP flow]]
+-------------------------
+
 Media format supported
 -------------------------
 
