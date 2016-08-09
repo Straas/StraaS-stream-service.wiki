@@ -1,1 +1,1 @@
-## FTP simple
+## [[FTP simple]]
