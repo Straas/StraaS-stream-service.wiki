@@ -1,2 +1,2 @@
 ## Scenario
-- [FTP simple](FTP-simple)
+- [FTP simple](Scenario#ftp-simple)
