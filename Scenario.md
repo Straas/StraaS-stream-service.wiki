@@ -4,3 +4,5 @@
   1. Upload the `iamdone.txt` file as EOF file
   1. Use [Add Job](https://github.com/StraaS/StraaS-stream-service/blob/master/sections/control.md#add_job) API
 3. After transcoding finished, download the result files from `/download` folder
+
+![ftp_client](https://github.com/StraaS/StraaS-stream-service/blob/master/images/wiki/ftp_client.png)
