@@ -21,6 +21,22 @@ You will get the `app_token` in the response as below
 ```
 
 #### Step2
+Login FTP by `account` and `password`.
+
+<img src="https://github.com/StraaS/StraaS-stream-service/blob/master/images/wiki/ftpsteps/p1-ftplogin.jpg" width="800" />
+
+#### Setp3
+After login, you could find `upload` folder for uploading the source video files and `download` folder for downloading the transcoded result.
+
+<img src="https://github.com/StraaS/StraaS-stream-service/blob/master/images/wiki/ftpsteps/p2-ftpfolders.jpg" width="800" />
+
+#### Step4
+Enter `upload` folder and select the files you want to transcode then drag them into `upload` folder.
+
+<img src="https://github.com/StraaS/StraaS-stream-service/blob/master/images/wiki/ftpsteps/p3-dragfilesupload.jpg" width="800" />
+
+
+#### Step5
 Use you `client_id` and `client_secret`
 
 1. Use FTP to batch upload video files into `/upload` folder 
