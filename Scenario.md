@@ -7,10 +7,10 @@ You should have below prerequisite from our StraaS operation team.
 
 | prerequisite | purpose |
 | --- | --- |
-| `<YOUR_CLIENT_ID>` | used to get `app_token` |
-| `<YOUR_CLIENT_SECRET>` | used to get `app_token` |
-| `<YOUR_ACCOUNT>` | used to login FTP and issue API request |
-| `<YOUR_FTP_PASSWORD>` | used to login FTP |
+| client_id: `<YOUR_CLIENT_ID>` | used to get `app_token` |
+| client_secret: `<YOUR_CLIENT_SECRET>` | used to get `app_token` |
+| account: `<YOUR_ACCOUNT>` | used to login FTP and issue API request |
+| ftp_password: `<YOUR_FTP_PASSWORD>` | used to login FTP |
 
 If the filename of source video file contains Chinese characters, the character encoding should be set to `UTF-8` for displaying correctly.
 
@@ -26,7 +26,7 @@ curl -X POST --header 'Content-Type: application/json' \
   'https://cms.straas.io/api/v1/app/token'
 ```
 
-You will get the `app_token` in the response as below. Keep it for the upcoming steps. (**Note:** the `app_token` is with expiration time, if it is expired you can use above command to get the new one)
+You will get the `app_token` in the response as below. Keep it for the follwing steps. (**Note:** the `app_token` is with expiration time, if it is expired you can use above command to get the new one)
 
 ```json
 {
