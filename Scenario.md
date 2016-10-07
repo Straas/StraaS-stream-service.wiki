@@ -12,6 +12,10 @@ You should have below prerequisite from our StraaS operation team.
 | `<YOUR_ACCOUNT>` | used to login FTP and issue API request |
 | `<YOUR_FTP_PASSWORD>` | used to login FTP |
 
+If the filename of source video file contains Chinese characters, the character encoding should be set to `UTF-8` for displaying correctly.
+
+<img src="https://github.com/StraaS/StraaS-stream-service/blob/master/images/wiki/ftpsteps/p0-ftputf8.jpg" width="800" />
+
 #### Step1
 Use `client_id` and `client_secret` to acquire `app_token`. Fill in `<YOUR_CLIENT_ID>` and `<YOUR_CLIENT_SECRET>` in below command.
 
@@ -67,5 +71,10 @@ curl -X POST --header 'Authorization: <YOUR_APPLICATION_TOKEN>' \
 
 
 #### Step6
-The registered `callback_url` will be notified with [different types of events](https://github.com/StraaS/StraaS-stream-service/blob/master/sections/control.md#callback) in each stage of transcoding process. Finally, you can download the transcoded files from the `download` folder of FTP.
+The registered `callback_url` will be notified with [different types of events](https://github.com/StraaS/StraaS-stream-service/blob/master/sections/control.md#callback) in each stage of transcoding process. Finally, you can download the transcoded files from the `download` folder of FTP. The transcoded result should be located under the path `download/<job_id>/filename/<hash>`. ()
 
+<img src="https://github.com/StraaS/StraaS-stream-service/blob/master/images/wiki/ftpsteps/p4-ftpdownload.jpg" width="800" />
+
+**Note: it is possible that the result will be shown after refreshing FTP**
+
+<img src="https://github.com/StraaS/StraaS-stream-service/blob/master/images/wiki/ftpsteps/p4-refreshdir.jpg" width="600" />
