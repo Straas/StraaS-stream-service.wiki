@@ -47,16 +47,7 @@ Enter `upload` folder and select the files you want to transcode then drag them 
 
 
 #### Step5
-After uploading done, there are 2 methods to trigger the batch transcoding job as below. The **Method2** provides finer grained interaction of the batch transcoding job (It can track the progress of the job). 
-
-1. Upload a file with specified name called `iamdone.txt` into the `upload` folder.
-1. **Use [Add Job](https://github.com/StraaS/StraaS-stream-service/blob/master/sections/control.md#add_job) API**
-
-
-#### Step6
-If you use Method1, the transcoding job will be triggered after uploading `iamdone.txt`, the transcoded result files will appear in the `download` folder after a while, take a cup of coffee then come back check.
-
-If you use Method2, the transcoding job is triggered by calling [Add Job](https://github.com/StraaS/StraaS-stream-service/blob/master/sections/control.md#add_job) API as below command. The parameters of post body are explained briefly as below (detailed [here](https://github.com/StraaS/StraaS-stream-service/blob/master/sections/control.md#add_job)).
+After uploading, use [Add Job](https://github.com/StraaS/StraaS-stream-service/blob/master/sections/control.md#add_job) API to trigger the batch transcoding process. The parameters of POST body are explained briefly as below (detailed [here](https://github.com/StraaS/StraaS-stream-service/blob/master/sections/control.md#add_job)).
 
 ```sh
 curl -X POST --header 'Authorization: <YOUR_APPLICATION_TOKEN>' \
@@ -75,6 +66,6 @@ curl -X POST --header 'Authorization: <YOUR_APPLICATION_TOKEN>' \
 | `encoder_profile` | | customized bitrate for some resolution |
 
 
-#### Step7
-For Method2, the registered `callback_url` will be notified when the job is finished. Then you can download the result from the `download` folder of FTP.
+#### Step6
+The registered `callback_url` will be notified with [different types of events](https://github.com/StraaS/StraaS-stream-service/blob/master/sections/control.md#callback) in each stage of transcoding process. Finally, you can download the transcoded files from the `download` folder of FTP.
 
