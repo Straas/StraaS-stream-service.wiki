@@ -14,7 +14,7 @@ You should have below prerequisite from our StraaS operation team.
 
 If the filename of source video file contains Chinese characters, the character encoding should be set to `UTF-8` for displaying correctly.
 
-<img src="https://github.com/StraaS/StraaS-stream-service/blob/master/images/wiki/ftpsteps/p0-ftputf8.jpg" width="800" />
+<img src="https://github.com/StraaS/StraaS-stream-service/blob/master/images/wiki/ftpsteps/p0-ftputf8.jpg" width="600" />
 
 #### Step1
 Use `client_id` and `client_secret` to acquire `app_token`. Fill in `<YOUR_CLIENT_ID>` and `<YOUR_CLIENT_SECRET>` in below command.
